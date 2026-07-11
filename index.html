@@ -9,6 +9,9 @@
     <meta property="og:description" content="Personal reading app for iPhone and iPad. EPUB, FB2, PDF, comics, AO3 Discovery. No ads, no accounts.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://gromozekapp.github.io/fanfic-web/">
+    <meta property="og:image" content="https://gromozekapp.github.io/fanfic-web/images/hero.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://gromozekapp.github.io/fanfic-web/images/hero.jpg">
     <link rel="canonical" href="https://gromozekapp.github.io/fanfic-web/">
     <style>
         :root {
@@ -107,6 +110,21 @@
             font-size: 0.85rem;
             color: var(--muted);
         }
+        .hero-image {
+            width: 100%;
+            max-width: 680px;
+            height: auto;
+            display: block;
+            margin: 0 auto 24px;
+            border-radius: 16px;
+            border: 1px solid var(--border);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+        }
+        @media (prefers-color-scheme: dark) {
+            .hero-image {
+                box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+            }
+        }
     </style>
 </head>
 <body>
@@ -115,6 +133,7 @@
             <span class="badge">Now on the App Store</span>
             <h1>Fanfic reader</h1>
             <p class="tagline">Books, AO3 &amp; your library — for iPhone and iPad</p>
+            <img class="hero-image" src="images/hero.jpg" width="1024" height="682" alt="Illustration: reader enjoying a story on iPhone in a cozy cafe at night">
             <a class="store-link" href="https://apps.apple.com/us/app/fanfic-reader/id6762230692" target="_blank" rel="noopener noreferrer">
                 <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" height="44">
             </a>
