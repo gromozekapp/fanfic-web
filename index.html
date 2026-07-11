@@ -3,10 +3,172 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="refresh" content="0; url=privacy.html">
-    <title>fanfic</title>
+    <title>Fanfic reader — Books, AO3 &amp; your library</title>
+    <meta name="description" content="Fanfic reader — unofficial personal reading app for iPhone and iPad. EPUB, FB2, PDF, comics, AO3 Discovery. Your library, your files. Free on the App Store.">
+    <meta property="og:title" content="Fanfic reader — Books, AO3 &amp; your library">
+    <meta property="og:description" content="Personal reading app for iPhone and iPad. EPUB, FB2, PDF, comics, AO3 Discovery. No ads, no accounts.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gromozekapp.github.io/fanfic-web/">
+    <link rel="canonical" href="https://gromozekapp.github.io/fanfic-web/">
+    <style>
+        :root {
+            color-scheme: light dark;
+            --bg: #f5f5f7;
+            --card: #ffffff;
+            --text: #1d1d1f;
+            --muted: #6e6e73;
+            --accent: #007aff;
+            --border: #d2d2d7;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #000000;
+                --card: #1c1c1e;
+                --text: #f5f5f7;
+                --muted: #98989d;
+                --accent: #0a84ff;
+                --border: #38383a;
+            }
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        main {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 32px 20px 64px;
+        }
+        header {
+            margin-bottom: 32px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin: 0 0 8px;
+        }
+        .tagline {
+            color: var(--muted);
+            font-size: 1.1rem;
+            margin: 0 0 24px;
+        }
+        .badge {
+            display: inline-block;
+            background: var(--accent);
+            color: #fff;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 16px;
+        }
+        .store-link {
+            display: inline-block;
+            margin: 8px 0 24px;
+        }
+        .store-link img {
+            height: 44px;
+            width: auto;
+        }
+        section {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px 22px;
+            margin-bottom: 16px;
+        }
+        h2 {
+            font-size: 1.15rem;
+            margin: 0 0 12px;
+        }
+        p, li { margin: 0 0 10px; }
+        ul { margin: 0 0 10px; padding-left: 1.25rem; }
+        a { color: var(--accent); }
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            justify-content: center;
+            margin-top: 24px;
+            font-size: 0.95rem;
+        }
+        footer {
+            margin-top: 24px;
+            color: var(--muted);
+            font-size: 0.9rem;
+            text-align: center;
+        }
+        .disclaimer {
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+    </style>
 </head>
 <body>
-    <p><a href="privacy.html">Privacy Policy</a></p>
+    <main>
+        <header>
+            <span class="badge">Now on the App Store</span>
+            <h1>Fanfic reader</h1>
+            <p class="tagline">Books, AO3 &amp; your library — for iPhone and iPad</p>
+            <a class="store-link" href="https://apps.apple.com/us/app/fanfic-reader/id6762230692" target="_blank" rel="noopener noreferrer">
+                <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" height="44">
+            </a>
+        </header>
+
+        <section>
+            <h2>Your library, your files</h2>
+            <p>
+                Fanfic reader is an unofficial personal reading app. Keep books, documents, and fanfiction
+                in one library — and pick up right where you left off.
+            </p>
+            <ul>
+                <li>Import from Files, Share sheet, iCloud Drive, or Wi‑Fi transfer</li>
+                <li>EPUB, FB2, MOBI, PDF, DJVU, CHM, Markdown, Office docs, comics (CBZ/CBR), and more</li>
+                <li>Collections, tags, favorites, reading stats, and full-text search</li>
+                <li>Bookmarks, highlights, annotations, and text-to-speech</li>
+                <li>Optional AO3 Discovery — browse and import EPUB to your library</li>
+                <li>Optional iCloud sync via Apple CloudKit</li>
+                <li>Home Screen widget to continue your last book</li>
+            </ul>
+            <p class="disclaimer">
+                Not affiliated with Archive of Our Own, authors, or publishers. You add and read your own content.
+            </p>
+        </section>
+
+        <section>
+            <h2>Privacy first</h2>
+            <ul>
+                <li>No ads, no accounts, no data collection</li>
+                <li>Your files stay on your device</li>
+                <li>Internet only for features you choose (AO3, Wi‑Fi transfer)</li>
+            </ul>
+            <p><a href="privacy.html">Read Privacy Policy</a></p>
+        </section>
+
+        <section>
+            <h2>Requirements</h2>
+            <ul>
+                <li>iPhone or iPad with iOS / iPadOS 18.6 or later</li>
+                <li>Free — no in-app purchases</li>
+            </ul>
+        </section>
+
+        <nav class="nav-links" aria-label="Related links">
+            <a href="https://apps.apple.com/us/app/fanfic-reader/id6762230692">App Store</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="https://github.com/gromozekapp/fanfic-web">GitHub</a>
+            <a href="https://github.com/gromozekapp">Developer</a>
+        </nav>
+
+        <footer>
+            <p>© 2026 Daniil Zolotarev / MaxAndLeo LTD</p>
+            <p>Questions? <a href="mailto:gromozeka@abv.bg">gromozeka@abv.bg</a></p>
+        </footer>
+    </main>
 </body>
 </html>

@@ -1,31 +1,38 @@
-# fanfic — support pages
+# Fanfic reader — support site
 
-Public pages for the [fanfic](https://github.com/gromozekapp/fanfic) iOS app.
+Public pages for **[Fanfic reader](https://apps.apple.com/us/app/fanfic-reader/id6762230692)** — an unofficial personal reading app for iPhone and iPad.
 
 | Page | URL |
 |------|-----|
+| App landing | https://gromozekapp.github.io/fanfic-web/ |
 | Privacy Policy | https://gromozekapp.github.io/fanfic-web/privacy.html |
 
-## Publishing (GitHub Pages)
+## App Store
 
-This folder is intended for the public repository `gromozekapp/fanfic-web`.
+**[Download on the App Store](https://apps.apple.com/us/app/fanfic-reader/id6762230692)**
 
-```bash
-# one-time setup
-gh repo create gromozekapp/fanfic-web --public --description "Privacy policy for fanfic iOS app"
-git clone git@github.com:gromozekapp/fanfic-web.git
-cp privacy.html index.html fanfic-web/
-cd fanfic-web
-git add .
-git commit -m "Add privacy policy"
-git push
+- **Category:** Books
+- **Price:** Free
+- **Requires:** iOS 18.6+
+- **Developer:** [Daniil Zolotarev](https://apps.apple.com/us/developer/daniil-zolotarev/id1787066658)
 
-# enable Pages: Settings → Pages → Deploy from branch main, folder / (root)
-# or:
-gh api repos/gromozekapp/fanfic-web/pages -X POST \
-  -f 'build_type=legacy' \
-  -f 'source[branch]=main' \
-  -f 'source[path]=/'
-```
+## About the app
+
+Fanfic reader keeps your books, documents, and fanfiction in one library on iPhone and iPad.
+
+- Import EPUB, FB2, MOBI, PDF, DJVU, CHM, Markdown, Office docs, comics (CBZ/CBR), and more
+- Collections, tags, favorites, full-text search, reading stats
+- Bookmarks, highlights, annotations, in-book search, text-to-speech
+- Optional AO3 Discovery (browse and import EPUB to your library)
+- Optional iCloud sync via Apple CloudKit
+- Home Screen widget to continue your last book
+- No ads, no accounts, no data collection
+
+**Not affiliated** with Archive of Our Own, authors, or publishers. You add and read your own content.
+
+## Contact
+
+- Email: [gromozeka@abv.bg](mailto:gromozeka@abv.bg)
+- GitHub: [@gromozekapp](https://github.com/gromozekapp)
 
 Use `https://gromozekapp.github.io/fanfic-web/privacy.html` as the Privacy Policy URL in App Store Connect.
